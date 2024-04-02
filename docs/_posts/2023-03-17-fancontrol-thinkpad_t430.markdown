@@ -3,7 +3,7 @@ layout: post
 title:  "Задолбался с перегревом ноутбука"
 date:   2023-03-17
 categories: post posts
----
+
 ![Signature](/favicon.ico)
 
 После обновления Ubuntu на ноутбуке ThinkPad T430 начал получать жесткий
@@ -13,9 +13,9 @@ categories: post posts
 1. https://wiki.gentoo.org/wiki/Fan_speed_control/lm_sensors%27_fancontrol
 2. https://wiki.gentoo.org/wiki/Lenovo_Thinkpad_T430
 
-С настройками утилиты thinkfan вообще не было проблем в автоматическом 
-режиме, а вот fancontrol пришлось настраивать вручную, используя утилиту 
-lm_sensor, поэтому решил забекапить тут настройки конфигов для данной 
+С настройками утилиты thinkfan вообще не было проблем в автоматическом
+режиме, а вот fancontrol пришлось настраивать вручную, используя утилиту
+lm_sensor, поэтому решил забекапить тут настройки конфигов для данной
 модели ноутбука на будущее.
 
 FILE /etc/thinkfan.conf
