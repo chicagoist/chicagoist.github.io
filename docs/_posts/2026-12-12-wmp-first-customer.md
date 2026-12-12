@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "WMP: The First Customer Who Does Not Exist Yet"
-date: 2026-12-12 14:30:00 +0100
+date: 2026-12-12 13:25:00 +0100
 categories: [wmp, engineering]
 tags: [android, kotlin, room, ksp, domain-model, testing, phase-1]
 excerpt: "Phase 1 opened with the smallest honest slice: a Customer and an optional Vehicle, a Room schema exported as a reviewable file, and 23 tests that run without a device."
